@@ -1,6 +1,6 @@
 services:
     speedtest-tracker:
-        image: linuxserver/speedtest-tracker:1.15.1
+        image: linuxserver/speedtest-tracker:1.15.2
         restart: unless-stopped
         container_name: speedtest-tracker
         ports:
