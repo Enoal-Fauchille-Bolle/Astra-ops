@@ -117,7 +117,7 @@ cp -r /mnt/restore-point/opt/k3s-data/immich/ /opt/k3s-data/immich-restored/
 
 11. ArgoCD will deploy all K3s services automatically from GitHub.
 12. Restore Docker Compose stacks via Portainer.
-13. Validate all services via Uptime Kuma and Homer dashboard.
+13. Validate all services via Uptime Kuma.
 
 **Estimated time:** 1–3 days for full restoration.
 

@@ -227,3 +227,9 @@ Pulsar.
   coming from the LAN, SFTPGo aside. Source ranges on the Kubernetes services were set
   aside: they do not cover NodePorts
   ([infrastructure.md](infrastructure.md#firewalls)).
+
+## Apps
+
+- **2026-12-10 — n8n, webcheck, dashdot, the Docker registry and its UI, Homer and the
+  GitHub runners are disabled.** None of them was in use any more. Their data stays on
+  Pulsar, still copied by the K3s Data job; n8n leaves the nightly database dumps.

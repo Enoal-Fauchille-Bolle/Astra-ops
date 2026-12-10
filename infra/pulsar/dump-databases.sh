@@ -33,7 +33,6 @@ KUMA_DATABASE="kuma"
 SQLITE=(
     "zerobyte=/var/lib/zerobyte/data/zerobyte.db"
     "vaultwarden=/opt/k3s-data/vaultwarden/db.sqlite3"
-    "n8n=/opt/k3s-data/n8n/data/database.sqlite"
     "sftpgo=/opt/k3s-data/sftpgo/sftpgo.db"
     "ntfy-user=/opt/k3s-data/ntfy/data/user.db"
     "jellyfin=/opt/k3s-data/jellyfin/config/data/jellyfin.db"

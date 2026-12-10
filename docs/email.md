@@ -97,7 +97,7 @@ Vaultwarden and SFTPGo read their SMTP credentials (`SMTP_HOST`, `SMTP_PASSWORD`
 from Kubernetes Secrets injected as environment variables. The values are stored in
 Infisical and synced into the cluster by ESO, through the `ExternalSecret` of each chart, with
 no manual `kubectl apply` required after the initial bootstrap ([secrets.md](secrets.md)).
-The other services that send email (n8n, Immich, Uptime Kuma) have no SMTP setting in this
+The other services that send email (Immich, Uptime Kuma) have no SMTP setting in this
 repository.
 
 Reference in deployments is unchanged:
@@ -121,7 +121,6 @@ env:
 | Service     | Usage                                              | Priority    |
 | ----------- | -------------------------------------------------- | ----------- |
 | Vaultwarden | User invitations, password reset, 2FA alerts       | 🔴 Critical |
-| n8n         | User invitations + `Send Email` workflow node      | 🔴 Critical |
 | Uptime Kuma | Downtime alerts                                    | 🟠 Optional |
 | Immich      | New user welcome, shared album notifications       | 🟠 Optional |
 | SFTPGo      | Upload/download events, backup status, share codes | 🟠 Optional |

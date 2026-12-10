@@ -111,8 +111,7 @@ alert when Pulsar is down, twice with Kuma's own alert.
 
 > **A `.lan` monitor tests the browser's path: AdGuard, then NPM.** Every `.lan` name
 > resolves to `192.168.1.201`, where NPM listens. When AdGuard or NPM fails, all of them
-> fall; the `Core` monitors name the cause. Only n8n goes straight to Traefik
-> (`http://192.168.1.201:9080`, header `Host: n8n.enoal.fr`).
+> fall; the `Core` monitors name the cause.
 
 > **One notification, `APS #monitoring`**, the default for new monitors, attached to every
 > monitor but to no group: a group's alert only repeated its child's. Kuma has no way,
