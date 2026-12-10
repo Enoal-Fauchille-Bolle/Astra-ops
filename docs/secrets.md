@@ -2,11 +2,11 @@
 
 Secrets are **never** committed to this repository. Three mechanisms coexist today:
 
-| Mechanism                                                                                                                    | Used by                                                                                         |
-| ---------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| [External Secrets Operator](https://external-secrets.io) (ESO) pulling from a self-hosted [Infisical](https://infisical.com) | advent-calendar, azerbot, botenoal, couchdb, github-runners, immich, sftpgo, umami, vaultwarden |
-| A `secrets.yaml` filled by hand from a committed `.example` template, applied with `kubectl apply`                           | criteri-fresque, and the disabled ntfy and scanopy                                              |
-| Portainer's **Environment variables** for each stack                                                                         | every Docker Compose stack (Layer A)                                                            |
+| Mechanism                                                                                                                    | Used by                                                                         |
+| ---------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| [External Secrets Operator](https://external-secrets.io) (ESO) pulling from a self-hosted [Infisical](https://infisical.com) | advent-calendar, azerbot, botenoal, couchdb, immich, sftpgo, umami, vaultwarden |
+| A `secrets.yaml` filled by hand from a committed `.example` template, applied with `kubectl apply`                           | criteri-fresque, and the disabled ntfy and scanopy                              |
+| Portainer's **Environment variables** for each stack                                                                         | every Docker Compose stack (Layer A)                                            |
 
 GHCR images also need a registry pull secret, created by hand (below).
 
@@ -18,8 +18,8 @@ flowchart LR
 ```
 
 Each of these services has a committed `ExternalSecret` (`templates/external-secret.yaml`
-in its chart, `k3s/github-runners/external-secret.yaml` for the runners) that describes which
-keys to pull from Infisical and how to map them into a Kubernetes Secret. ArgoCD deploys
+in its chart) that describes which keys to pull from Infisical and how to map them into a
+Kubernetes Secret. ArgoCD deploys
 the `ExternalSecret` object; ESO resolves it automatically against Infisical and creates
 the `Secret`, with no manual intervention.
 
