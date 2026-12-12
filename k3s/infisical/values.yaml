@@ -39,7 +39,7 @@ redis:
 app:
   image:
     repository: infisical/infisical
-    tag: "v0.167.23"
+    tag: "v0.167.26"
     pullPolicy: IfNotPresent
   replicaCount: 1
   env:
