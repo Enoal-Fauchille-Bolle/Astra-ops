@@ -2,7 +2,7 @@ namespace: web
 
 image:
   repository: ghcr.io/enoal-fauchille-bolle/liftrank
-  tag: 0.5.2
+  tag: 0.6.0
   pullPolicy: IfNotPresent
 
 replicaCount: 1
